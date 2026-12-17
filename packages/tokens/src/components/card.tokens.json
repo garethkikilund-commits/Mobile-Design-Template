@@ -1,0 +1,64 @@
+{
+  "card": {
+    "$description": "Component tokens for Card / Media Card (Figma node 2161:14338). Every value points at a semantic or sizing token, so themes apply automatically.",
+    "radius": {"$type":"dimension","$value":"{size.xs}"},
+    "body": {
+      "padding": {"$type":"dimension","$value":"{size.regular}"},
+      "gap": {"$type":"dimension","$value":"{size.2xs}"},
+      "background": {"$type":"color","$value":"{color.background.neutral.primary}"}
+    },
+    "content": {
+      "gap": {"$type":"dimension","$value":"{size.2xs}"}
+    },
+    "title": {
+      "color": {"$type":"color","$value":"{color.text.neutral.primary}"}
+    },
+    "description": {
+      "color": {"$type":"color","$value":"{color.text.neutral.tertiary}"}
+    },
+    "action": {
+      "inset": {"$type":"dimension","$value":"{size.regular}"},
+      "gap": {"$type":"dimension","$value":"{size.2xs}"},
+      "background": {"$type":"color","$value":"{color.background.overlay.neutral.3quarter.overlay}"},
+      "blur": {"$type":"dimension","$value":"{blur.background-24}"}
+    },
+    "inside": {
+      "title-color": {"$type":"color","$value":"{color.text.neutral.inverse.primary}"},
+      "description-color": {"$type":"color","$value":"{color.text.neutral.inverse.primary}"},
+      "gradient-start": {"$type":"color","$value":"{color.background.overlay.gradient.monochromatic.dark.none}"},
+      "gradient-end": {"$type":"color","$value":"{color.background.overlay.gradient.monochromatic.dark.full}"}
+    },
+    "hover": {
+      "shadow": {"$type":"shadow","$value":"{shadow.surface-level-2}"}
+    },
+    "pressing": {
+      "body-background": {"$type":"color","$value":"{color.background.neutral.secondary}"}
+    },
+    "active": {
+      "body-background": {"$type":"color","$value":"{color.background.brand.subtle}"},
+      "text-color": {"$type":"color","$value":"{color.text.brand.primary}"},
+      "border-color": {"$type":"color","$value":"{color.border.brand.primary}"},
+      "border-width": {"$type":"dimension","$value":{"value":1,"unit":"px"}},
+      "shadow": {"$type":"shadow","$value":"{shadow.surface-level-2}"}
+    },
+    "slider": {
+      "indicator": {
+        "inset": {"$type":"dimension","$value":"{size.regular}"},
+        "padding-x": {"$type":"dimension","$value":"{size.2xs}"},
+        "padding-y": {"$type":"dimension","$value":"{size.3xs}"},
+        "gap": {"$type":"dimension","$value":"{size.xs}"},
+        "radius": {"$type":"dimension","$value":"{size.3xs}"},
+        "background": {"$type":"color","$value":"{color.background.overlay.neutral.1quarter.overlay}"},
+        "blur": {"$type":"dimension","$value":"{blur.background-4}"},
+        "text-color": {"$type":"color","$value":"{color.text.neutral.primary}"}
+      }
+    },
+    "loading": {
+      "loader-height": {"$type":"dimension","$value":{"value":24,"unit":"px"}},
+      "loader-short-width": {"$type":"dimension","$value":{"value":116,"unit":"px"}},
+      "loader-radius": {"$type":"dimension","$value":"{size.3xs}"},
+      "loader-background": {"$type":"color","$value":"{color.background.neutral.secondary}"},
+      "loader-highlight": {"$type":"color","$value":"{color.background.neutral.primary}"}
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "blur": {
+    "$type": "dimension",
+    "$description": "Background blur radii, from the Figma effect styles. These are Figma radii; CSS backdrop-filter uses half the value (blur(calc(var(--blur-background-24) / 2))).",
+    "background-24": {"$value":"{size.2xl}","$description":"Figma style: Blur/Background Blur - 24px"},
+    "background-4": {"$value":"{size.3xs}","$description":"Figma style: Blur/Background Blur - 4px"}
+  },
+  "shadow": {
+    "$type": "shadow",
+    "surface-level-2": {
+      "$description": "Figma style: Shadow/Surface Level 2. The colour is hard-coded in Figma (not a colour variable).",
+      "$value": {
+        "color": {"colorSpace":"srgb","components":[0.7059,0.7373,0.7961],"alpha":0.5,"hex":"#b4bccb"},
+        "offsetX": {"value":0,"unit":"px"},
+        "offsetY": {"value":0,"unit":"px"},
+        "blur": {"value":24,"unit":"px"},
+        "spread": {"value":0,"unit":"px"}
+      }
+    }
+  }
+}

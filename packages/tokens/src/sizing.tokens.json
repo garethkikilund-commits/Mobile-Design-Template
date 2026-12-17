@@ -1,0 +1,14 @@
+{
+  "size": {
+    "$type": "dimension",
+    "$description": "Sizing primitives, from the Figma 'Sizing Primitives' collection (spacing and radius).",
+    "3xs": {"$value":{"value":4,"unit":"px"}},
+    "2xs": {"$value":{"value":8,"unit":"px"}},
+    "xs": {"$value":{"value":12,"unit":"px"}},
+    "regular": {"$value":{"value":16,"unit":"px"}},
+    "xl": {"$value":{"value":20,"unit":"px"}},
+    "2xl": {"$value":{"value":24,"unit":"px"}},
+    "3xl": {"$value":{"value":32,"unit":"px"}},
+    "full": {"$value":{"value":999,"unit":"px"}}
+  }
+}

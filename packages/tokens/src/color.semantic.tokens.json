@@ -1,0 +1,196 @@
+{
+  "color": {
+    "$type": "color",
+    "$description": "Semantic colours, from the Figma 'Colour Usage' collection. $value is the Light mode. $extensions[\"com.mobile-template\"].mode.dark is the Dark mode. $extensions[\"com.mobile-template\"].opacity is a percentage (0-100) per mode; it is omitted when both modes are fully opaque.",
+    "background": {
+      "neutral": {
+        "primary": {"$value":"{color.grey.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.100}"}}}},
+        "secondary": {"$value":"{color.grey.20}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.90}"}}}},
+        "tertiary": {"$value":"{color.grey.30}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.80}"}}}},
+        "inverse": {
+          "primary": {"$value":"{color.grey.100}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.10}"}}}},
+          "secondary": {"$value":"{color.grey.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.20}"}}}},
+          "tertiary": {"$value":"{color.grey.80}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.80}"}}}},
+          "dark": {"$value":"{color.static.black}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.static.black}"}}}}
+        },
+        "disabled": {"$value":"{color.grey.40}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.60}"}}}},
+        "light": {"$value":"{color.static.white}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.static.white}"}}}}
+      },
+      "brand": {
+        "primary": {"$value":"{color.purple.60}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.60}"}}}},
+        "secondary": {"$value":"{color.purple.70}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.30}"}}}},
+        "tertiary": {"$value":"{color.purple.50}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.80}"}}}},
+        "subtle": {"$value":"{color.purple.20}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.90}"}}}}
+      },
+      "semantic": {
+        "success": {
+          "subtle": {"$value":"{color.green.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.green.90}"}}}},
+          "bold": {"$value":"{color.green.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.green.30}"}}}}
+        },
+        "warning": {
+          "subtle": {"$value":"{color.orange.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.orange.90}"}}}},
+          "bold": {"$value":"{color.orange.70}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.orange.30}"}}}}
+        },
+        "error": {
+          "subtle": {"$value":"{color.red.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.red.90}"}}}},
+          "bold": {"$value":"{color.red.70}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.red.30}"}}}}
+        },
+        "information": {
+          "subtle": {"$value":"{color.blue.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.blue.90}"}}}},
+          "bold": {"$value":"{color.blue.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.blue.30}"}}}}
+        }
+      },
+      "overlay": {
+        "neutral": {
+          "subtle": {"$value":"{color.grey.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.static.black}"},"opacity":{"light":90,"dark":90}}}},
+          "half": {
+            "overlay": {"$value":"{color.grey.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.100}"},"opacity":{"light":50,"dark":50}}}}
+          },
+          "3quarter": {
+            "overlay": {"$value":"{color.grey.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.100}"},"opacity":{"light":75,"dark":75}}}}
+          },
+          "inverse": {
+            "subtle": {"$value":"{color.grey.100}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.100}"},"opacity":{"light":5,"dark":90}}}},
+            "half": {
+              "overlay": {"$value":"{color.grey.100}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.100}"},"opacity":{"light":50,"dark":50}}}}
+            },
+            "3quarter": {
+              "overlay": {"$value":"{color.grey.100}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.100}"},"opacity":{"light":75,"dark":75}}}}
+            },
+            "1quarter": {
+              "overlay": {"$value":"{color.grey.100}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.100}"},"opacity":{"light":25,"dark":25}}}}
+            }
+          },
+          "1quarter": {
+            "overlay": {"$value":"{color.grey.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.static.black}"},"opacity":{"light":25,"dark":25}}}}
+          }
+        },
+        "gradient": {
+          "monochromatic": {
+            "dark": {
+              "none": {"$value":"{color.grey.100}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.100}"},"opacity":{"light":0,"dark":0}}}},
+              "full": {"$value":"{color.grey.100}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.static.black}"},"opacity":{"light":75,"dark":75}}}}
+            },
+            "light": {
+              "full": {"$value":"{color.static.white}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.static.white}"},"opacity":{"light":75,"dark":75}}}},
+              "none": {"$value":"{color.static.white}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.static.white}"},"opacity":{"light":0,"dark":0}}}}
+            }
+          },
+          "brand": {
+            "brand": {
+              "primary": {"$value":"{color.purple.60}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.100}"},"opacity":{"light":100,"dark":0}}}},
+              "secondary": {"$value":"{color.pink.60}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.30}"},"opacity":{"light":100,"dark":75}}}},
+              "tertiary": {"$value":"{color.pink.60}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.20}"},"opacity":{"light":0,"dark":75}}}}
+            }
+          }
+        }
+      }
+    },
+    "text": {
+      "neutral": {
+        "primary": {"$value":"{color.grey.100}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.10}"}}}},
+        "secondary": {"$value":"{color.grey.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.20}"}}}},
+        "tertiary": {"$value":"{color.grey.80}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.30}"}}}},
+        "disabled": {"$value":"{color.grey.70}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.40}"}}}},
+        "inverse": {
+          "primary": {"$value":"{color.grey.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.100}"}}}},
+          "secondary": {"$value":"{color.grey.20}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.90}"}}}},
+          "tertiary": {"$value":"{color.grey.30}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.80}"}}}},
+          "dark": {"$value":"{color.static.black}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.static.black}"}}}}
+        },
+        "light": {"$value":"{color.static.white}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.static.white}"}}}}
+      },
+      "brand": {
+        "primary": {"$value":"{color.purple.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.10}"}}}},
+        "inverse": {"$value":"{color.purple.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.90}"}}}},
+        "mid": {"$value":"{color.purple.60}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.40}"}}}}
+      },
+      "semantic": {
+        "success": {
+          "primary": {"$value":"{color.green.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.green.10}"}}}},
+          "inverse": {"$value":"{color.green.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.green.100}"}}}}
+        },
+        "warning": {
+          "primary": {"$value":"{color.orange.80}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.orange.20}"}}}},
+          "inverse": {"$value":"{color.orange.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.orange.100}"}}}}
+        },
+        "error": {
+          "primary": {"$value":"{color.red.70}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.red.20}"}}}},
+          "inverse": {"$value":"{color.red.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.red.100}"}}}}
+        },
+        "information": {
+          "primary": {"$value":"{color.blue.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.blue.20}"}}}},
+          "inverse": {"$value":"{color.blue.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.blue.100}"}}}}
+        }
+      }
+    },
+    "icon": {
+      "neutral": {
+        "primary": {"$value":"{color.grey.100}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.10}"}}}},
+        "secondary": {"$value":"{color.grey.100}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.10}"}}}},
+        "tertiary": {"$value":"{color.grey.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.20}"}}}},
+        "disabled": {"$value":"{color.grey.80}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.30}"}}}},
+        "inverse": {
+          "primary": {"$value":"{color.grey.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.90}"}}}},
+          "secondary": {"$value":"{color.grey.20}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.80}"}}}},
+          "tertiary": {"$value":"{color.grey.30}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.30}"}}}}
+        }
+      },
+      "brand": {
+        "primary": {"$value":"{color.purple.100}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.10}"}}}},
+        "inverse": {"$value":"{color.purple.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.90}"}}}}
+      },
+      "semantic": {
+        "success": {
+          "primary": {"$value":"{color.green.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.green.20}"}}}},
+          "inverse": {"$value":"{color.green.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.green.90}"}}}}
+        },
+        "warning": {
+          "primary": {"$value":"{color.orange.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.orange.20}"}}}},
+          "inverse": {"$value":"{color.orange.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.orange.90}"}}}}
+        },
+        "error": {
+          "primary": {"$value":"{color.red.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.red.20}"}}}},
+          "inverse": {"$value":"{color.red.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.red.90}"}}}}
+        },
+        "information": {
+          "primary": {"$value":"{color.blue.90}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.blue.20}"}}}},
+          "inverse": {"$value":"{color.blue.10}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.blue.90}"}}}}
+        }
+      }
+    },
+    "border": {
+      "neutral": {
+        "light": {"$value":"{color.static.white}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.static.black}"}}}},
+        "secondary": {"$value":"{color.grey.50}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.70}"}}}},
+        "inverse": {
+          "primary": {"$value":"{color.grey.70}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.50}"}}}},
+          "secondary": {"$value":"{color.grey.50}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.50}"}}}}
+        },
+        "primary": {"$value":"{color.grey.20}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.grey.90}"}}}}
+      },
+      "brand": {
+        "primary": {"$value":"{color.purple.60}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.40}"}}}},
+        "inverse": {"$value":"{color.purple.50}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.purple.50}"}}}}
+      },
+      "semantic": {
+        "success": {
+          "primary": {"$value":"{color.green.30}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.green.70}"}}}},
+          "inverse": {"$value":"{color.green.80}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.green.30}"}}}}
+        },
+        "warning": {
+          "primary": {"$value":"{color.orange.30}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.orange.70}"}}}},
+          "inverse": {"$value":"{color.orange.70}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.orange.30}"}}}}
+        },
+        "error": {
+          "primary": {"$value":"{color.red.30}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.red.70}"}}}},
+          "inverse": {"$value":"{color.red.80}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.red.30}"}}}}
+        },
+        "information": {
+          "primary": {"$value":"{color.blue.30}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.blue.70}"}}}},
+          "inverse": {"$value":"{color.blue.70}","$extensions":{"com.mobile-template":{"mode":{"dark":"{color.blue.30}"}}}}
+        }
+      }
+    }
+  }
+}

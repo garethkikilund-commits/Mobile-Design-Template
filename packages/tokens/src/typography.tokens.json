@@ -1,0 +1,32 @@
+{
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "headers": {"$value":["Gothic A1","system-ui","-apple-system","Segoe UI","sans-serif"]},
+      "body": {"$value":["Gothic A1","system-ui","-apple-system","Segoe UI","sans-serif"]}
+    },
+    "weight": {
+      "200": {"$value":300,"$description":"Named 200 to match the Figma variable. Its Figma style is 'Light', which is weight 300 in Gothic A1."},
+      "400": {"$value":400},
+      "500": {"$value":500},
+      "600": {"$value":600},
+      "700": {"$value":700},
+      "$type": "fontWeight"
+    },
+    "size": {
+      "$type": "dimension",
+      "headers": {
+        "h1": {"$value":{"value":29,"unit":"px"}},
+        "h2": {"$value":{"value":26,"unit":"px"}},
+        "h3": {"$value":{"value":23,"unit":"px"}},
+        "h4": {"$value":{"value":20,"unit":"px"}},
+        "h5": {"$value":{"value":18,"unit":"px"}},
+        "h6": {"$value":{"value":16,"unit":"px"}}
+      },
+      "paragraph": {
+        "body": {"$value":{"value":16,"unit":"px"}},
+        "body-small": {"$value":{"value":14,"unit":"px"}}
+      }
+    }
+  }
+}
